@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Register your interest in tuition at Pusat Tuisyen Titian Impian, NZX Commercial Centre, Ara Damansara.">
+<title>Registration & Enquiry | PTTI</title>
+<style>
+:root{--navy:#09284f;--blue:#123d71;--gold:#f5b619;--ink:#162238;--muted:#59677a}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 Arial,Helvetica,sans-serif;background:#f7f9fc;color:var(--ink)}
+a{color:inherit}.wrap{width:min(1040px,calc(100% - 36px));margin:auto}
+.top{background:var(--navy);color:white}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:16px 0}
+.brand{display:flex;gap:13px;align-items:center;text-decoration:none}.crest{display:grid;place-items:center;background:var(--gold);color:var(--navy);font-size:20px;font-weight:900;border:3px solid white;border-radius:14px;width:64px;height:64px}.brand-name{font-weight:800;line-height:1.15}.brand small{display:block;color:#f8d77a;margin-top:5px;font-size:.85rem}
+nav{display:flex;gap:19px;flex-wrap:wrap}nav a{text-decoration:none;font-weight:bold}nav a:hover{text-decoration:underline}
+.hero{background:linear-gradient(115deg,#08284e,#184979);padding:54px 0;color:white}.hero h1{font-size:clamp(2rem,4.8vw,3.1rem);margin:7px 0}.hero p{max-width:720px;color:#e3edfa}.eyebrow{font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:#ffd563}
+.main{display:grid;grid-template-columns:1.5fr .8fr;gap:24px;margin:32px auto 64px}.panel{background:white;padding:26px;border:1px solid #e4eaf2;border-radius:16px;box-shadow:0 7px 25px rgba(9,40,79,.06)}h2{margin:0 0 9px;color:var(--navy)}.hint{color:var(--muted);margin-top:0}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}label{font-weight:700;font-size:.91rem}input,select,textarea{padding:12px;border:1px solid #b8c7d9;border-radius:8px;font:inherit;width:100%;background:white;color:var(--ink)}textarea{resize:vertical}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:7px}.option{font-size:.9rem;border:1px solid #d3e1ef;background:#f5f9ff;border-radius:10px;padding:9px 12px;display:flex;gap:7px;align-items:center;font-weight:500}.option input{width:auto;accent-color:var(--navy)}
+.btn{border:0;cursor:pointer;display:inline-block;border-radius:9px;text-decoration:none;background:var(--gold);color:var(--navy);font:800 1rem Arial;padding:13px 20px}.btn:hover{filter:brightness(.95)}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.outline{background:white;border:2px solid #d7e1ec}.note{font-size:.88rem;color:var(--muted)}.feature{border-bottom:1px solid #e8edf4;padding:12px 0}.feature:last-child{border:0}.feature strong{color:var(--navy)}.number{font-size:1.5rem;font-weight:800;color:var(--navy)}footer{background:var(--navy);text-align:center;color:#e3eefa;padding:22px}
+@media(max-width:780px){.main{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.panel{padding:19px}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><span class="crest">PTTI</span><span class="brand-name">PUSAT TUISYEN<br>TITIAN IMPIAN<small>Impian Bermula Di Sini!</small></span></a><nav><a href="index.html">Home</a><a href="index.html#programmes">Programmes</a><a href="index.html#promotions">Promotions</a><a href="registration.html" style="color:#ffd563">Registration</a></nav></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">Join PTTI</div><h1>Student Registration & Enquiry</h1><p>Interested in our 90-minute, small-group tuition classes? Fill in the details below to start a WhatsApp enquiry with PTTI.</p></div></section>
+<main class="wrap main">
+<section class="panel"><h2>Tell us about your child</h2><p class="hint">This form prepares a WhatsApp message. It does not save information on this website or confirm registration.</p>
+<form id="enquiryForm">
+<div class="formgrid">
+<div class="field full"><label for="parent">Parent / Guardian Name *</label><input id="parent" name="parent" maxlength="100" required placeholder="Enter your name" autocomplete="name"></div>
+<div class="field"><label for="student">Student's first name (optional)</label><input id="student" name="student" maxlength="80" placeholder="First name only"></div>
+<div class="field"><label for="level">Current school level *</label><select id="level" name="level" required><option value="">Select a level</option><option>Year 3</option><option>Year 4</option><option>Year 5</option><option>Year 6</option><option>Form 1</option><option>Form 2</option><option>Form 3</option><option>Form 4</option><option>Form 5</option></select></div>
+<div class="field full"><label>Subjects interested in *</label><div class="chips"><label class="option"><input type="checkbox" name="subject" value="Bahasa Melayu"> Bahasa Melayu</label><label class="option"><input type="checkbox" name="subject" value="English"> English</label><label class="option"><input type="checkbox" name="subject" value="Mathematics"> Mathematics</label><label class="option"><input type="checkbox" name="subject" value="Science"> Science</label><label class="option"><input type="checkbox" name="subject" value="Sejarah"> Sejarah</label></div></div>
+<div class="field full"><label for="message">Questions or preferred class times (optional)</label><textarea id="message" rows="3" maxlength="500" placeholder="Tell us anything you would like to know..."></textarea></div>
+</div>
+<div class="buttons"><button type="submit" class="btn">Continue to WhatsApp</button><a href="index.html" class="btn outline">Back to Homepage</a></div>
+<p class="note">WhatsApp will open with a pre-filled message. Please review it before sending. Do not include IC numbers, medical details or other sensitive personal information here.</p>
+<p id="feedback" role="alert" style="color:#a52727;font-weight:bold"></p>
+</form></section>
+<aside class="panel"><h2>Why PTTI?</h2><div class="feature"><strong>90-minute lessons</strong><br>Time to learn, practise and check understanding.</div><div class="feature"><strong>Small-group classes</strong><br>Extra support for Year 3 to Form 5.</div><div class="feature"><strong>BM · English · Maths · Science · Sejarah</strong></div><div class="feature"><strong>One-time registration fee</strong><br>RM20. Ask us about current tuition fees and promotions.</div><div class="feature"><strong>Visit us</strong><br>A-2-01, Blok A, No. 2, Jalan PJU 1A/41B, Pusat Dagangan NZX, 47301 Petaling Jaya, Selangor.</div><div class="feature"><strong>WhatsApp PTTI</strong><br><a class="number" href="https://wa.me/601156577575">011-5657 7575</a></div></aside>
+</main>
+<footer>&copy; <span id="year"></span> Pusat Tuisyen Titian Impian (PTTI). <a href="index.html">Return to Homepage</a></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiryForm').addEventListener('submit',function(event){
+ event.preventDefault();
+ const parent=document.getElementById('parent').value.trim();
+ const student=document.getElementById('student').value.trim();
+ const level=document.getElementById('level').value;
+ const subjects=Array.from(document.querySelectorAll('input[name="subject"]:checked')).map(el=>el.value);
+ const notes=document.getElementById('message').value.trim();
+ const feedback=document.getElementById('feedback');
+ if(!parent||!level||!subjects.length){feedback.textContent='Please enter your name, select a school level, and choose at least one subject.';return;}
+ feedback.textContent='';
+ const msg=['Hi PTTI, I would like to enquire about tuition classes.','Parent/Guardian: '+parent,student?'Student first name: '+student:null,'Level: '+level,'Subjects: '+subjects.join(', '),notes?'Questions / preferred time: '+notes:null].filter(Boolean).join('\n');
+ window.location.href='https://wa.me/601156577575?text='+encodeURIComponent(msg);
+});
+</script>
+</body></html>
